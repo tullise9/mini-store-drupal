@@ -1,0 +1,6 @@
+product_interactions:  
+  js:
+    js/product-interactions.js: {}
+  dependencies:
+    - core/drupal
+    - core/once

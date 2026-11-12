@@ -1,0 +1,5 @@
+name: Mini Store
+type: module
+description: Custom functionality for our mini-store.
+package: Custom
+core_version_requirement: ^11

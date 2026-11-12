@@ -1,0 +1,7 @@
+mini_store.products:
+  path: '/products/custom'
+  defaults:
+    _controller: '\Drupal\mini_store\Controller\ProductController::listProducts'
+    _title: 'Our Products'
+  requirements:
+    _permission: 'access content'

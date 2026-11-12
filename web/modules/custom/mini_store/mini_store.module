@@ -1,0 +1,14 @@
+<?php 
+
+function mini_store_theme($existing, $type, $theme, $path){
+    return ['product_card' => [
+                'variables' => [
+                    'title' => NULL,
+                    'price' => NULL,
+                    'stock' => NULL,
+                    'id' => NULL,
+                ],
+                'template' => 'product-card',
+        ],
+    ];
+}

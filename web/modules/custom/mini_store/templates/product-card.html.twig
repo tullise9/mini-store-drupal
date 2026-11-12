@@ -1,0 +1,9 @@
+<!-- attach custom javaScript library to the twig template -->
+{{ attach_library('mini_store/product_interactions') }}
+
+<div class="product-card">
+    <h3>{{ title }}</h3>
+    <p>Price: ${{ price }}</p>
+    <p>In Stock: {{ stock }}</p>
+    <button type="button" class="add-to-cart" data-product-id="{{ id }}">Add to cart</button>
+</div>

@@ -1,0 +1,34 @@
+# Composer dependencies
+/vendor/
+
+# Drupal uploaded files
+/web/sites/default/files/
+
+# Environment variables
+.env
+.env.*
+
+# DDEV generated files
+.ddev/.dbimageBuild/
+.ddev/.webimageBuild/
+
+# macOS files
+.DS_Store
+
+# IDE files
+.idea/
+.vscode/
+
+# Drupal core
+/web/core/
+
+# Composer-installed Drupal extensions
+/web/modules/contrib/
+/web/themes/contrib/
+/web/profiles/contrib/
+/web/libraries/
+
+# Other generated Drupal files
+/web/autoload.php
+/web/sites/default/settings.php
+/web/sites/default/services.yml
