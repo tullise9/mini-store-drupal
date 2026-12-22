@@ -5,3 +5,11 @@ mini_store.products:
     _title: 'Our Products'
   requirements:
     _permission: 'access content'
+
+mini_store.product_update:
+  path: '/products/update'
+  defaults:
+    _form: '\Drupal\mini_store\Form\ProductUpdateForm'
+    _title: 'Update Product'
+  requirements:
+    _permission: 'administer nodes'

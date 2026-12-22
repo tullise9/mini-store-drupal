@@ -11,9 +11,10 @@ class ProductUpdateForm extends FormBase {
         return 'mini_store_product_update';
     }
 
-    /*Define form elements here with render arrays to tell Drupal for they should be displayed
+    /* 
+    Define form elements here with render arrays to tell Drupal for they should be displayed
     $form[] - An array containing the form's structure and elements
-    $form_state[] - n object containing information about the form's current state, 
+    $form_state[] - an object containing information about the form's current state, 
         including submitted values. 
     */
     
@@ -41,5 +42,21 @@ class ProductUpdateForm extends FormBase {
         ];
 
         return $form;
+    }
+
+    /*
+    Drupal automatically calls submitForm after the form passes validation 
+    $form is passed by reference using an &
+    use the $form_state object to access form values
+    */
+
+    public function submitForm(array &$form, FormStateInterface $form_state) {
+        // Process submitted data.
+
+        $price = $form_state->getValue('price');
+        $stock = $form_state->getValue('stock');
+
+        //messenger() returns a messenger service object
+        $this->messenger()->addStatus("Price: $price \nStock: $stock");
     }
 }
