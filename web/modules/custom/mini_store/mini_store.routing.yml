@@ -1,3 +1,4 @@
+# Route for displaying all products
 mini_store.products:
   path: '/products/custom'
   defaults:
@@ -6,10 +7,15 @@ mini_store.products:
   requirements:
     _permission: 'access content'
 
+# Route for updatng an individual product
 mini_store.product_update:
-  path: '/products/update'
+  path: '/products/{node}/update'
   defaults:
     _form: '\Drupal\mini_store\Form\ProductUpdateForm'
     _title: 'Update Product'
   requirements:
     _permission: 'administer nodes'
+  options:
+  parameters:
+    node:
+      type: entity:node # automatically loads the node object
